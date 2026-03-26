@@ -1,0 +1,152 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+
+body
+{
+    background-color: rgb(33, 33, 34);
+}
+
+.title {
+    font:  15vw/1 "Major Mono Display", monospace;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    top: 10%;
+    filter: drop-shadow(0px 20px 20px rgba(255, 255, 255, 0.637));
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+    height: 50vh;
+
+    
+
+}
+
+.button {
+    font-family: "Major Mono Display", monospace;
+    font: small-caps bold 24px/1 sans-serif;
+    background-color: transparent;
+    color: rgb(31, 31, 31);
+    padding: 10px 20px;
+    text-align: center;
+    border: 6px solid #212122;
+    border-radius: 5px;
+    display: block;
+    font-size: 15vw/1;
+    margin: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.button:hover {
+    background-color: #212122;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+.button-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    background-color: #ffffff;
+    width: auto;
+    height: 5vh;
+}
+.img_slider {
+    width: 100%;
+    height: 500px; 
+    overflow: hidden;
+    z-index: 1;
+}
+
+.my_slide img {
+    filter: blur(13px);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+figure {
+    position: relative;
+    left: 0;
+    width: 400%;
+    animation: 30s my_slide infinite;
+}
+
+.my_slide {
+    float: left;
+    width: 25%;
+}
+
+@keyframes my_slide {
+    0%
+    {
+        left: 0%;
+    }
+
+    9%
+    {
+        left: 0%;
+    }
+
+    18%
+    {
+        left: -100%;
+    }
+
+    27%
+    {
+        left: -100%;
+    }
+
+    36%
+    {
+        left: -200%;
+    }
+
+    45%
+    {
+        left: -200%;
+    }
+
+    54%
+    {
+        left: -300%;
+    }
+
+    63%
+    {
+        left: -300%;
+    }
+
+    72%
+    {
+        left: -200%;
+    }
+
+    81%
+    {
+        left: -200%;
+    }
+
+    90%
+    {
+        left: -100%;
+    }
+
+    99%
+    {
+        left: -100%;
+    }
+
+    100%
+    {
+        left: 0%;
+    }
+}
