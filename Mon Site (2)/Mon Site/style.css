@@ -6,7 +6,79 @@
 
 body
 {
+    user-select: none;
     background-color: rgb(33, 33, 34);
+}
+
+.parti {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Game_page {
+    margin-top: 2vh;
+    display: inline flow-root;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.Game {
+    width: auto;
+    height: auto;
+    border-radius: 5px; 
+    overflow: hidden;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.DownelodFond {
+    margin-top: 1vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30vh;
+    height: 10vh;
+    background-color: transparent;
+    border: none;
+    border-radius: 3px;
+    box-shadow: #212122;
+}
+
+.buttonT {
+    filter: drop-shadow(0px 0px 20px rgba(82, 255, 66, 0.664));
+    font: bold 1.5vw/1 "Major Mono Display", monospace;
+    background-color:#6bff66;
+    color: rgb(255, 255, 255);
+    padding: 8% 15%;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    border-bottom: #35c230 solid 10px;
+    display: block;
+    margin: 1vw;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.7s ease;
+    z-index: 10;
+ 
+}
+.buttonT:hover {
+    background-color: #6bff66;
+    border-bottom: #35c230 solid 5px;
+    color: #ffffff;
+    /* transform: scale(1); */
+    font: small-caps bold 1.4vw/1 sans-serif;
+}
+
+.texte_parti {
+    margin-top: 5vh;
+    font: 1.5vw/1 "Major Mono Display", monospace;
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border: 0px solid #212122;
+    box-shadow: #212122;
 }
 
 .title {
@@ -50,7 +122,7 @@ body
     font:  2vw/1 "Major Mono Display", monospace;
     background-color: transparent;
     color: rgb(31, 31, 31);
-    padding: 10px 20px;
+    padding: 0.1% 0.2%;
     text-align: center;
     border: none;
     border-radius: 5px;
@@ -71,6 +143,7 @@ body
 }
 
 .container {
+    box-shadow: 0px 0px 80px rgb(255, 255, 255);
     display: flex;
     align-items: center;
     z-index: 10;
