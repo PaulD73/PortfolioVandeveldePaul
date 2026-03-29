@@ -6,7 +6,8 @@
 
 body
 {
-    user-select: none;
+    overflow-x: hidden;
+    /* user-select: none;*/
     background-color: rgb(33, 33, 34);
 }
 
@@ -19,18 +20,43 @@ body
 
 .Game_page {
     margin-top: 2vh;
-    display: inline flow-root;
-    flex-direction: row;
+    display: grid; /* 🔥 essentiel */
+    grid-template-columns: repeat(4, minmax(180px, 1fr));
+    gap: 1.2rem;
+    justify-items: center;
+    align-items: start;
+}
+/* Le cadre (le container) */
+.Game {
+    width: 15vw;
+    height: 20vw;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    overflow: hidden; /* Important pour que l'image ne dépasse pas des bords arrondis */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    /* Optionnel : centre l'image si elle est plus petite */
+    display: flex;
     justify-content: center;
     align-items: center;
 }
-.Game {
-    width: auto;
+
+/* L'image à l'intérieur */
+.Game img {
+    max-width: 90%;  /* L'image ne dépasse pas du cadre */
+    max-height: 90%; /* Elle garde ses proportions */
+    width: auto;     /* Elle ne s'étire pas de force */
     height: auto;
-    border-radius: 5px; 
-    overflow: hidden;
-    object-fit: cover;
-    z-index: 1;
+    object-fit: contain; 
+}
+
+
+.Game:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    
 }
 
 .DownelodFond {
@@ -47,10 +73,10 @@ body
 }
 
 .buttonT {
-    filter: drop-shadow(0px 0px 20px rgba(82, 255, 66, 0.664));
+    filter: drop-shadow(0px 0px 10px rgba(82, 255, 66, 0.664));
     font: bold 1.5vw/1 "Major Mono Display", monospace;
     background-color:#6bff66;
-    color: rgb(255, 255, 255);
+    color: #212122;
     padding: 8% 15%;
     text-align: center;
     border: none;
@@ -60,7 +86,7 @@ body
     margin: 1vw;
     text-decoration: none;
     cursor: pointer;
-    transition: all 0.7s ease;
+    transition: all 0.2s ease;
     z-index: 10;
  
 }
@@ -68,8 +94,8 @@ body
     background-color: #6bff66;
     border-bottom: #35c230 solid 5px;
     color: #ffffff;
-    /* transform: scale(1); */
-    font: small-caps bold 1.4vw/1 sans-serif;
+    transform: scale(1);
+    /* font: small-caps bold 1.5vw/1 sans-serif; */
 }
 
 .texte_parti {
@@ -102,7 +128,7 @@ body
     text-decoration: none;
     z-index: 10;
     padding-left: 10%;
-    position: fixed;
+    position: absolute;
     cursor: pointer;
 }
 
@@ -144,7 +170,7 @@ body
     margin: 1vw;
     text-decoration: none;
     cursor: pointer;
-    transition: all 0.7s ease;
+    transition: all 0.5s ease;
     z-index: 10;
     position: static;
     
@@ -153,12 +179,12 @@ body
 .button:hover {
     background-color: #212122;
     color: #ffffff;
-    /* transform: scale(1); */
-    font: small-caps bold 2.2vw/1 sans-serif;
+    transform: scale(1.1);
+    /* font: small-caps bold 2.2vw/1 sans-serif; */
 }
 
 .container {
-    box-shadow: 0px 0px 80px rgb(255, 255, 255);
+    box-shadow: 0px 0px 80px rgb(0, 0, 0);
     display: flex;
     align-items: center;
     justify-content: space-between;
